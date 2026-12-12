@@ -41,7 +41,7 @@ a { color: inherit; }
 .nav-link.active { color: var(--accent); background: #18211a; font-weight: 600; }
 .nav-icon { display: grid; place-items: center; width: 17px; color: #8692a3; font-size: 17px; }
 .nav-link.active .nav-icon { color: var(--accent); }
-.nav-count { margin-left: auto; color: #9aa5b4; font-size: 11px; }
+.nav-count { margin-left: auto; color: #a1acba; font-size: 11px; }
 .area-dot { display: grid; place-items: center; width: 21px; height: 21px; border-radius: 7px; font-weight: 700; font-size: 12px; }
 .dot-russian { color: var(--blue); background: #182439; }
 .dot-programming { color: var(--purple); background: #241e35; }
