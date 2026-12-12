@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090c12">
+  <title>WINTER BOOTCAMP 26/27</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#dashboard" aria-label="Winter Bootcamp, ir al dashboard">
+        <span class="brand-mark">W<span>.</span></span>
+        <span><strong>WINTER</strong><small>BOOTCAMP 26/27</small></span>
+      </a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-link active" data-view="dashboard"><span class="nav-icon">⌂</span>Dashboard</button>
+        <button class="nav-link" data-view="calendar"><span class="nav-icon">▦</span>Calendario</button>
+        <button class="nav-link" data-view="tasks"><span class="nav-icon">◷</span>Tareas<span class="nav-count" id="pending-count">0</span></button>
+      </nav>
+      <div class="sidebar-label area-label">TUS ÁREAS</div>
+      <nav class="main-nav" aria-label="Áreas de progreso">
+        <button class="nav-link" data-view="russian"><span class="area-dot dot-russian">Я</span>Ruso</button>
+        <button class="nav-link" data-view="programming"><span class="area-dot dot-programming">⌘</span>Programación</button>
+        <button class="nav-link" data-view="trading"><span class="area-dot dot-trading">↗</span>Trading</button>
+        <button class="nav-link" data-view="fitness"><span class="area-dot dot-fitness">✳</span>Fitness</button>
+      </nav>
+      <div class="sidebar-label">SEGUIMIENTO</div>
+      <nav class="main-nav" aria-label="Seguimiento">
+        <button class="nav-link" data-view="stats"><span class="nav-icon">▤</span>Estadísticas</button>
+        <button class="nav-link" data-view="settings"><span class="nav-icon">⚙</span>Configuración</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-streak"><span>✦</span><div><strong id="sidebar-streak">0 días</strong><small>Racha actual</small></div></div>
+        <div class="sidebar-date" id="sidebar-date"></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Abrir navegación">☰</button>
+        <div class="breadcrumb"><span>WINTER BOOTCAMP</span><b>/</b><strong id="breadcrumb-current">Dashboard</strong></div>
+        <div class="topbar-actions"><span class="today-chip"><i></i><span id="topbar-date"></span></span><span class="avatar" aria-hidden="true">R</span></div>
+      </header>
+      <div id="view-root" class="view-root" tabindex="-1"></div>
+      <footer class="footer">Hecho para avanzar, un día a la vez <span>✳</span></footer>
+    </main>
+  </div>
+  <div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <div class="modal-backdrop" id="modal-backdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" id="modal">
+      <div id="modal-content"></div>
+    </section>
+  </div>
+</body>
+</html>
